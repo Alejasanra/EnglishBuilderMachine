@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSASCOM - The Description Family</title>
+    <link rel="stylesheet" href="osascom.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="top-announcement" data-i18n="announcementText">
+    <i class="fa-solid fa-trophy" aria-hidden="true"></i> TURN GRAMMAR INTO A GAME • TURN LEARNING INTO AN ADVENTURE!
+</div>
+
+<header class="site-header">
+    <div class="brand-container header-wrap">
+        <a href="englishbuildermachine-main/homepage02.html#home" class="logo-area" aria-label="The English Builder Machine home">
+            <div class="logo-placeholder-box" aria-hidden="true">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+            <div>
+                <div class="logo-title">THE ENGLISH</div>
+                <div class="logo-subtitle">BUILDER MACHINE™</div>
+            </div>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="englishbuildermachine-main/homepage02.html#home">Home</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#method">The Method</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#boardgame">Board Game</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#resources">Resources</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#community">Community</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#story">Story</a></li>
+                <li><a href="englishbuildermachine-main/homepage02.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <div class="lang-toggle" aria-label="Language selector">
+                <button class="lang-btn active" type="button" data-lang="en">EN</button>
+                <button class="lang-btn" type="button" data-lang="es">ES</button>
+            </div>
+            <a class="icon-btn" href="englishbuildermachine-main/homepage02.html#resources" title="Resources" aria-label="Resources">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </a>
+            <a class="icon-btn" href="englishbuildermachine-main/homepage02.html#boardgame" title="Board game" aria-label="Board game">
+                <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag" data-i18n="descriptionFamily">THE DESCRIPTION FAMILY</span>
+            <h1>OSASCOM</h1>
+            
+            <h2 data-i18n="heroSubtitle">Adjectives go in this order!</h2>
+
+            <p data-i18n="heroText">
+                Learn how to describe people, animals and objects using adjectives in the correct order before the noun.
+            </p>
+
+            <button class="primary-btn" onclick="scrollToSection('lesson')" data-i18n="startLearning">
+                Start learning →
+            </button>
+        </div>
+
+        <div class="hero-character">
+            <img
+                class="professor"
+                src="englishbuildermachine-main/10 icons/05-Osas.png"
+                alt="OSASCOM, the adjective master"
+                width="683"
+                height="1024"
+            >
+            <div class="speech" data-i18n="speechBubble">
+                Let's describe the world in English!
+            </div>
+        </div>
+    </section>
+
+    <!-- OSASCOM ORDER -->
+    <section class="section" id="lesson">
+
+        <div class="section-heading">
+            <span class="number">01</span>
+            <div>
+                <h2 data-i18n="familyTitle">Meet the OSASCOM Family</h2>
+                <p data-i18n="familySubtitle">Discover the seven types of adjectives.</p>
+            </div>
+        </div>
+
+        <div class="order-grid">
+
+            <article class="order-card opinion">
+                <span class="letter">O</span>
+                <div class="order-icon">❤️</div>
+                <h3>OPINION</h3>
+                <p data-i18n="opinionPrompt">What do you think?</p>
+                <small data-i18n="opinionExamples">Beautiful, ugly, amazing, nice</small>
+            </article>
+
+            <article class="order-card size">
+                <span class="letter">S</span>
+                <div class="order-icon">📏</div>
+                <h3>SIZE</h3>
+                <p data-i18n="sizePrompt">How big or small?</p>
+                <small data-i18n="sizeExamples">Small, big, tiny, huge</small>
+            </article>
+
+            <article class="order-card age">
+                <span class="letter">A</span>
+                <div class="order-icon">🕒</div>
+                <h3>AGE</h3>
+                <p data-i18n="agePrompt">How old?</p>
+                <small data-i18n="ageExamples">New, old, young, ancient</small>
+            </article>
+
+            <article class="order-card shape">
+                <span class="letter">S</span>
+                <div class="order-icon">🧊</div>
+                <h3>SHAPE</h3>
+                <p data-i18n="shapePrompt">What shape?</p>
+                <small data-i18n="shapeExamples">Round, square, oval, rectangular</small>
+            </article>
+
+            <article class="order-card color">
+                <span class="letter">C</span>
+                <div class="order-icon">🎨</div>
+                <h3>COLOR</h3>
+                <p data-i18n="colorPrompt">What color?</p>
+                <small data-i18n="colorExamples">Red, blue, yellow, black</small>
+            </article>
+
+            <article class="order-card origin">
+                <span class="letter">O</span>
+                <div class="order-icon">🌎</div>
+                <h3>ORIGIN</h3>
+                <p data-i18n="originPrompt">Where from?</p>
+                <small data-i18n="originExamples">Italian, Japanese, American</small>
+            </article>
+
+            <article class="order-card material">
+                <span class="letter">M</span>
+                <div class="order-icon">🪵</div>
+                <h3>MATERIAL</h3>
+                <p data-i18n="materialPrompt">What is it made of?</p>
+                <small data-i18n="materialExamples">Wooden, leather, metal, glass</small>
+            </article>
+
+            <article class="order-card noun-card">
+                <span class="letter">+</span>
+                <div class="order-icon">📦</div>
+                <h3>NOUN</h3>
+                <p data-i18n="nounPrompt">The thing being described.</p>
+                <small data-i18n="nounExamples">Table, car, dress, backpack</small>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- RULE -->
+    <section class="rule-card">
+        <div class="rule-icon">💡</div>
+        <div>
+            <h2 data-i18n="rememberRule">Remember the rule!</h2>
+            <p data-i18n="ruleText">
+                When more than one adjective comes before a noun, use the OSASCOM order.
+            </p>
+            <strong data-i18n="ruleOrder">
+                OPINION → SIZE → AGE → SHAPE → COLOR → ORIGIN → MATERIAL → NOUN
+            </strong>
+        </div>
+    </section>
+
+    <!-- EXAMPLES -->
+    <section class="section">
+
+        <div class="section-heading">
+            <span class="number">02</span>
+            <div>
+                <h2 data-i18n="examplesTitle">Real Life Examples</h2>
+                <p data-i18n="examplesSubtitle">See how the adjectives work together.</p>
+            </div>
+        </div>
+
+        <div class="examples-grid">
+
+            <article class="example-card">
+                <span>🎒</span>
+                <h3 data-i18n="exampleOne">A beautiful small new square blue Italian leather backpack.</h3>
+                <p data-i18n="exampleOneRule">Opinion → Size → Age → Shape → Color → Origin → Material → Noun</p>
+            </article>
+
+            <article class="example-card">
+                <span>🍕</span>
+                <h3 data-i18n="exampleTwo">A delicious large hot Italian pizza.</h3>
+                <p data-i18n="exampleTwoRule">Opinion → Size → Temperature → Origin → Noun</p>
+            </article>
+
+            <article class="example-card">
+                <span>💍</span>
+                <h3 data-i18n="exampleThree">An expensive small old Swiss gold ring.</h3>
+                <p data-i18n="exampleThreeRule">Opinion → Size → Age → Origin → Material → Noun</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE BUILDER -->
+    <section class="section builder-section" id="builder">
+
+        <div class="section-heading">
+            <span class="number">03</span>
+            <div>
+                <h2 data-i18n="builderTitle">OSASCOM Delivery Service</h2>
+                <p data-i18n="builderSubtitle">Choose your descriptors and unlock the noun!</p>
+            </div>
+        </div>
+
+        <div class="builder-card">
+
+            <div class="delivery-header">
+                <span>📦</span>
+                <div>
+                    <h3 data-i18n="deliveryHeader">Build your description!</h3>
+                    <p data-i18n="deliverySubtitle">Choose at least TWO descriptors.</p>
+                </div>
+            </div>
+
+            <div class="descriptor-groups" id="descriptor-groups">
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectOpinionLabel">❤️ OPINION</label>
+                    <select id="opinion">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="beautiful">Beautiful</option>
+                        <option value="ugly">Ugly</option>
+                        <option value="amazing">Amazing</option>
+                        <option value="delicious">Delicious</option>
+                        <option value="expensive">Expensive</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectSizeLabel">📏 SIZE</label>
+                    <select id="size">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="small">Small</option>
+                        <option value="big">Big</option>
+                        <option value="large">Large</option>
+                        <option value="tiny">Tiny</option>
+                        <option value="huge">Huge</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectAgeLabel">🕒 AGE</label>
+                    <select id="age">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="new">New</option>
+                        <option value="old">Old</option>
+                        <option value="young">Young</option>
+                        <option value="ancient">Ancient</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectShapeLabel">🧊 SHAPE</label>
+                    <select id="shape">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="round">Round</option>
+                        <option value="square">Square</option>
+                        <option value="oval">Oval</option>
+                        <option value="rectangular">Rectangular</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectColorLabel">🎨 COLOR</label>
+                    <select id="color">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="red">Red</option>
+                        <option value="blue">Blue</option>
+                        <option value="yellow">Yellow</option>
+                        <option value="black">Black</option>
+                        <option value="white">White</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectOriginLabel">🌎 ORIGIN</label>
+                    <select id="origin">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="Italian">Italian</option>
+                        <option value="Japanese">Japanese</option>
+                        <option value="American">American</option>
+                        <option value="French">French</option>
+                        <option value="Mexican">Mexican</option>
+                    </select>
+                </div>
+
+                <div class="descriptor-group">
+                    <label data-i18n="selectMaterialLabel">🪵 MATERIAL</label>
+                    <select id="material">
+                        <option value="" data-i18n="chooseAdjective">Choose an adjective</option>
+                        <option value="wooden">Wooden</option>
+                        <option value="leather">Leather</option>
+                        <option value="metal">Metal</option>
+                        <option value="glass">Glass</option>
+                        <option value="cotton">Cotton</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="noun-area">
+                <div class="lock-icon" id="lock-icon">🔒</div>
+                <h3 id="noun-title" data-i18n="nounLocked">The Noun is Locked!</h3>
+                <p id="noun-description" data-i18n="nounLockedText">
+                    Select at least two descriptors to unlock your noun.
+                </p>
+
+                <select id="noun-select" disabled>
+                    <option value="" data-i18n="chooseNoun">Choose your noun</option>
+                    <option value="backpack">Backpack</option>
+                    <option value="book">Book</option>
+                    <option value="table">Table</option>
+                    <option value="watch">Watch</option>
+                    <option value="dress">Dress</option>
+                    <option value="car">Car</option>
+                </select>
+            </div>
+
+            <div class="result-area">
+                <span class="result-label" data-i18n="finalDescriptionLabel">YOUR FINAL DESCRIPTION</span>
+                <div id="final-description" data-i18n="finalDescriptionPlaceholder">
+                    Your description will appear here...
+                </div>
+                <p id="delivery-feedback" data-i18n="deliveryWaiting">
+                    📦 Your delivery is waiting!
+                </p>
+            </div>
+
+            <button class="reset-btn" onclick="resetBuilder()" data-i18n="startAgain">
+                ↻ Start again
+            </button>
+
+        </div>
+    </section>
+
+    <!-- SUBJECT AND COMPLEMENT -->
+    <section class="section">
+
+        <div class="section-heading">
+            <span class="number">04</span>
+            <div>
+                <h2 data-i18n="sentenceTitle">OSASCOM Inside a Sentence</h2>
+                <p data-i18n="sentenceSubtitle">Descriptors can be used in the Subject and Complement.</p>
+            </div>
+        </div>
+
+        <div class="sentence-grid">
+
+            <article class="sentence-card">
+                <span class="sentence-icon">🏠</span>
+                <h3 data-i18n="insideSubject">INSIDE THE SUBJECT</h3>
+                <p>
+                    <strong data-i18n="subjectExampleStrong">The beautiful old American wooden house</strong>
+                    <span data-i18n="subjectExampleVerb">is amazing.</span>
+                </p>
+                <small data-i18n="subjectExampleLabel">Subject: The beautiful old American wooden house</small>
+            </article>
+
+            <article class="sentence-card">
+                <span class="sentence-icon">⌚</span>
+                <h3 data-i18n="insideComplement">INSIDE THE COMPLEMENT</h3>
+                <p>
+                    <span data-i18n="complementIntro">I bought</span>
+                    <strong data-i18n="complementExampleStrong">a beautiful small new Japanese metal watch.</strong>
+                </p>
+                <small data-i18n="complementExampleLabel">Complement: a beautiful small new Japanese metal watch</small>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section">
+
+        <div class="section-heading">
+            <span class="number">05</span>
+            <div>
+                <h2 data-i18n="quizTitle">OSASCOM Challenge</h2>
+                <p data-i18n="quizSubtitle">Test your knowledge!</p>
+            </div>
+        </div>
+
+        <div class="quiz-card">
+
+            <span class="quiz-label" data-i18n="quizQuestionLabel">QUESTION 01</span>
+
+            <h3 data-i18n="quizQuestionHeading">Choose the correct adjective order:</h3>
+
+            <div class="question" data-i18n="quizQuestionText">
+                Which sentence is correct?
+            </div>
+
+            <div class="answers">
+                <button class="answer" onclick="checkAnswer(this, false)" data-i18n="quizAnswerA">
+                    A blue beautiful Italian car.
+                </button>
+
+                <button class="answer" onclick="checkAnswer(this, true)" data-i18n="quizAnswerB">
+                    A beautiful blue Italian car.
+                </button>
+
+                <button class="answer" onclick="checkAnswer(this, false)" data-i18n="quizAnswerC">
+                    An Italian beautiful blue car.
+                </button>
+            </div>
+
+            <div id="quiz-feedback"></div>
+
+            <button class="reset-btn" onclick="resetQuiz()" data-i18n="tryAgain">
+                Try again ↻
+            </button>
+
+        </div>
+    </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+    <div class="brand-container">
+        <div class="footer-wrap">
+            <a class="footer-brand" href="englishbuildermachine-main/homepage02.html#home">
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i> The English Builder Machine™
+            </a>
+
+            <div class="footer-socials" aria-label="Social media">
+                <a href="englishbuildermachine-main/homepage02.html#contact" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                <a href="englishbuildermachine-main/homepage02.html#contact" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="englishbuildermachine-main/homepage02.html#contact" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-tagline">
+            Build English. Understand English. Think in English.<br>
+            © 2026 The English Builder Machine™. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<script src="osascom.js"></script>
+</body>
+</html>

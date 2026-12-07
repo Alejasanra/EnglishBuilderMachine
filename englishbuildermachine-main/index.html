@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The English Builder Machine™ — Official Platform & Matrix</title>
+    <link rel="stylesheet" href="css/index.css">
+   
+</head>
+<body>
+
+    <div class="editor-guide-banner">
+        🛠️ MARCO MUESTRA & MATRIX INTEGRADA — Reemplaza las cajas punteadas por tus archivos e imágenes locales
+    </div>
+
+    <div class="site-container">
+
+        <!-- 1. HEADER / NAVIGATION -->
+        <header class="main-header">
+            <div class="logo-placeholder">
+                <!-- SUBE AQUÍ TU LOGO -->
+                [ LOGO: English Builder Machine™ ]
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#method">Método</a></li>
+                    <li><a href="#matrix">Matriz 20 Pilares</a></li>
+                    <li><a href="#characters">Personajes</a></li>
+                    <li><a href="#boardgame">Juego de Mesa</a></li>
+                    <li><a href="#resources">Recursos</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- 2. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <h1>The English Builder Machine™</h1>
+            <div class="hero-subtitle">Build English. Understand English. Think in English.</div>
+            <p class="hero-description">
+                Un sistema de aprendizaje visual e interactivo para construir oraciones en inglés bloque a bloque usando la lógica de módulos gramaticales.
+            </p>
+        </section>
+
+        <!-- 3. THE PROBLEM VS SOLUTION -->
+        <section class="problem-section">
+            <h2>Why Is English So Hard?</h2>
+            <div class="problem-grid">
+                <div class="problem-card">❓ Too many rules</div>
+                <div class="problem-card">📚 Too much memorization</div>
+                <div class="problem-card">🌀 Too many exceptions</div>
+                <div class="solution-card">🧩 What if English could be BUILT instead?</div>
+            </div>
+        </section>
+
+        <!-- 4. CORE MACHINE MODULES -->
+        <section id="method" class="machine-bar-section">
+            <h2>Core Machine Modules</h2>
+            <p style="font-size: 13px; color: var(--text-muted);">
+                Cada oración se construye mediante esta barra secuencial de bloques de colores:
+            </p>
+            <div class="modules-banner-container">
+                <!-- SUBE AQUÍ TU IMAGEN / BANNER DE ICONOS -->
+                <img src="Build English Machine.png" alt="Build English Machine Toolbar Icon Set">
+            </div>
+        </section>
+
+        <!-- TAB NAVIGATION FOR MAIN MATRIX AND GAME ENGINE -->
+        <div class="tab-controls">
+            <button class="tab-btn active" onclick="switchTab('matrix-tab')">📐 Matriz Gramatical 20 Pilares</button>
+            <button class="tab-btn" onclick="switchTab('characters-tab')">👥 Personajes Guía</button>
+        </div>
+
+        <!-- TAB 1: THE 20 PILLARS GRAMMAR MATRIX & GAME ENGINE -->
+        <div id="matrix-tab" class="tab-content active">
+            <div class="matrix-layout">
+
+                <div class="matrix-grid">
+                    <div style="grid-column: span 4; text-align: center; background: #dbeafe; border: 2px solid #60a5fa; border-radius: 8px; padding: 8px; font-weight: bold; color: #1e40af;">
+                        📐 THE 12 VERB TENSES MATRIX
+                    </div>
+
+                    <!-- 01 SIMPLE PRESENT -->
+                    <div class="pillar-card simple">
+                        <div class="card-header">01 – SIMPLE PRESENT</div>
+                        <div class="card-examples"><span class="q">What do you do?</span><span class="a">I always study.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">FRQ</div><div class="box hl-verb">V1 (-s)</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">DON'T/DOESN'T</div><div class="box hl-verb">V1</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">DO/DOES</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 02 PRESENT CONTINUOUS -->
+                    <div class="pillar-card continuous">
+                        <div class="card-header">02 – PRESENT CONTINUOUS</div>
+                        <div class="card-examples"><span class="q">What are you doing?</span><span class="a">I am studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">AM/IS/ARE</div><div class="box hl-ing">V1-ing</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">AM/IS/ARE NOT</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">AM/IS/ARE</div><div class="box">S</div><div class="box hl-ing">V1-ing</div></div></div>
+                    </div>
+
+                    <!-- 03 PRESENT PERFECT -->
+                    <div class="pillar-card perfect">
+                        <div class="card-header">03 – PRESENT PERFECT</div>
+                        <div class="card-examples"><span class="q">Have you studied?</span><span class="a">I have studied.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAVE/HAS</div><div class="box hl-verb">V3</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAVEN'T/HASN'T</div><div class="box hl-verb">V3</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">HAVE/HAS</div><div class="box">S</div><div class="box hl-verb">V3</div></div></div>
+                    </div>
+
+                    <!-- 04 PRESENT PERF. CONT. -->
+                    <div class="pillar-card perf-cont">
+                        <div class="card-header">04 – PRESENT PERF. CONT.</div>
+                        <div class="card-examples"><span class="q">How long studied?</span><span class="a">I have been studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAVE/HAS BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAVEN'T BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">HAVE/HAS</div><div class="box">S</div><div class="box hl-ing">BEEN V-ing</div></div></div>
+                    </div>
+
+                    <!-- 05 SIMPLE PAST -->
+                    <div class="pillar-card simple">
+                        <div class="card-header">05 – SIMPLE PAST</div>
+                        <div class="card-examples"><span class="q">What did you do?</span><span class="a">I studied.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-verb">V2</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">DIDN'T</div><div class="box hl-verb">V1</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">DID</div><div class="box">S</div><div class="box hl-verb">V1</div><div class="box">OMPT?</div></div></div>
+                    </div>
+
+                    <!-- 06 PAST CONTINUOUS -->
+                    <div class="pillar-card continuous">
+                        <div class="card-header">06 – PAST CONTINUOUS</div>
+                        <div class="card-examples"><span class="q">Were you studying?</span><span class="a">I was studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WAS/WERE</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WASN'T/WEREN'T</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WAS/WERE</div><div class="box">S</div><div class="box hl-ing">V1-ing</div></div></div>
+                    </div>
+
+                    <!-- 07 PAST PERFECT -->
+                    <div class="pillar-card perfect">
+                        <div class="card-header">07 – PAST PERFECT</div>
+                        <div class="card-examples"><span class="q">Had you studied?</span><span class="a">I had studied.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAD</div><div class="box hl-verb">V3</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HADN'T</div><div class="box hl-verb">V3</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">HAD</div><div class="box">S</div><div class="box hl-verb">V3</div></div></div>
+                    </div>
+
+                    <!-- 08 PAST PERF. CONT. -->
+                    <div class="pillar-card perf-cont">
+                        <div class="card-header">08 – PAST PERF. CONT.</div>
+                        <div class="card-examples"><span class="q">Had you been?</span><span class="a">I had been studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HAD BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">HADN'T BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">HAD</div><div class="box">S</div><div class="box hl-ing">BEEN V-ing</div></div></div>
+                    </div>
+
+                    <!-- 09 SIMPLE FUTURE -->
+                    <div class="pillar-card simple">
+                        <div class="card-header">09 – SIMPLE FUTURE</div>
+                        <div class="card-examples"><span class="q">Will you study?</span><span class="a">I will study.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WILL</div><div class="box hl-verb">V1</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WON'T</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WILL</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 10 FUTURE CONTINUOUS -->
+                    <div class="pillar-card continuous">
+                        <div class="card-header">10 – FUTURE CONTINUOUS</div>
+                        <div class="card-examples"><span class="q">Will you be studying?</span><span class="a">I will be studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WILL BE</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WON'T BE</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WILL</div><div class="box">S</div><div class="box hl-ing">BE V-ing</div></div></div>
+                    </div>
+
+                    <!-- 11 FUTURE PERFECT -->
+                    <div class="pillar-card perfect">
+                        <div class="card-header">11 – FUTURE PERFECT</div>
+                        <div class="card-examples"><span class="q">Will you have done?</span><span class="a">I will have studied.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WILL HAVE</div><div class="box hl-verb">V3</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WON'T HAVE</div><div class="box hl-verb">V3</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WILL</div><div class="box">S</div><div class="box hl-verb">HAVE V3</div></div></div>
+                    </div>
+
+                    <!-- 12 FUTURE PERF. CONT. -->
+                    <div class="pillar-card perf-cont">
+                        <div class="card-header">12 – FUTURE PERF. CONT.</div>
+                        <div class="card-examples"><span class="q">How long studied?</span><span class="a">I will have been studying.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WILL HAVE BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WON'T HAVE BEEN</div><div class="box hl-ing">V1-ing</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WILL</div><div class="box">S</div><div class="box hl-ing">HAVE BEEN V-ing</div></div></div>
+                    </div>
+
+                    <div style="grid-column: span 4; text-align: center; background: #e2e8f0; border: 2px solid #94a3b8; border-radius: 8px; padding: 6px; font-weight: bold; color: #334155;">
+                        💡 MODAL VERBS (13–16) &nbsp;&nbsp;|&nbsp;&nbsp; ⚙️ TO BE ENGINE (17–20)
+                    </div>
+
+                    <!-- 13 WOULD -->
+                    <div class="pillar-card modal">
+                        <div class="card-header">13 – WOULD</div>
+                        <div class="card-examples"><span class="q">What would you do?</span><span class="a">I would travel.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WOULD</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WOULDN'T</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WOULD</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 14 COULD -->
+                    <div class="pillar-card modal">
+                        <div class="card-header">14 – COULD</div>
+                        <div class="card-examples"><span class="q">Could you help?</span><span class="a">I could assist.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">COULD</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">COULDN'T</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">COULD</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 15 SHOULD -->
+                    <div class="pillar-card modal">
+                        <div class="card-header">15 – SHOULD</div>
+                        <div class="card-examples"><span class="q">What should I do?</span><span class="a">You should rest.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">SHOULD</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">SHOULDN'T</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">SHOULD</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 16 MUST -->
+                    <div class="pillar-card modal">
+                        <div class="card-header">16 – MUST</div>
+                        <div class="card-examples"><span class="q">What must you do?</span><span class="a">You must sign.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">MUST</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">MUSTN'T</div><div class="box hl-verb">V1</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">MUST</div><div class="box">S</div><div class="box hl-verb">V1</div></div></div>
+                    </div>
+
+                    <!-- 17 TO BE PRESENTE -->
+                    <div class="pillar-card tobe">
+                        <div class="card-header">17 – TO BE (PRESENTE)</div>
+                        <div class="card-examples"><span class="q">Who are you?</span><span class="a">I am ready.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">AM/IS/ARE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">AM/IS/ARE NOT</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">AM/IS/ARE</div><div class="box">S</div></div></div>
+                    </div>
+
+                    <!-- 18 TO BE PASADO -->
+                    <div class="pillar-card tobe">
+                        <div class="card-header">18 – TO BE (PASADO)</div>
+                        <div class="card-examples"><span class="q">Where were you?</span><span class="a">I was there.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WAS/WERE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WASN'T/WEREN'T</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WAS/WERE</div><div class="box">S</div></div></div>
+                    </div>
+
+                    <!-- 19 TO BE IMPERATIVO -->
+                    <div class="pillar-card tobe">
+                        <div class="card-header">19 – TO BE (IMPERATIVO)</div>
+                        <div class="card-examples"><span class="q">Instruction</span><span class="a">Be careful!</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box hl-aux">BE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box hl-aux">DON'T BE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Let's</div><div class="box">Be...</div></div></div>
+                    </div>
+
+                    <!-- 20 TO BE FUTURO -->
+                    <div class="pillar-card tobe">
+                        <div class="card-header">20 – TO BE (FUTURO)</div>
+                        <div class="card-examples"><span class="q">Will you be there?</span><span class="a">I will be ready.</span></div>
+                        <div class="formula-row"><div class="badge plus">+</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WILL BE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge minus">-</div><div class="formula-boxes"><div class="box">S</div><div class="box hl-aux">WON'T BE</div><div class="box">OMPT</div></div></div>
+                        <div class="formula-row"><div class="badge query">?</div><div class="formula-boxes"><div class="box">Wh</div><div class="box hl-aux">WILL</div><div class="box">S</div><div class="box">BE</div></div></div>
+                    </div>
+
+                </div>
+
+                <!-- SIDEBAR PANEL -->
+                <div class="sidebar-panel">
+                    <div class="side-box" style="border-left: 5px solid #2563eb;">
+                        <h3>🎲🎲 CÓMO JUGAR</h3>
+                        <p><b>① Tiempos Verbales:</b> Lanza 2 dados (2-12) para elegir el pilar.</p>
+                        
+                        <div style="margin: 10px 0; text-align: center; background: #fff; padding: 8px; border-radius: 6px; border: 1px dashed #2563eb;">
+                            <button id="rollDiceBtn" onclick="rollDice()" style="background: #2563eb; color: white; border: none; padding: 8px 12px; font-weight: bold; border-radius: 4px; cursor: pointer; width: 100%;">
+                                🎲 LANZAR DADOS (2 - 12)
+                            </button>
+                            <div id="diceResult" style="margin-top: 8px; font-size: 11px; color: #1e293b; font-weight: bold; display: none;">
+                                Dado 1: <span id="d1">-</span> | Dado 2: <span id="d2">-</span><br>
+                                Suma Total: <span id="dSum" style="color: #2563eb; font-size: 13px;">-</span>
+                                <div id="specialRule" style="margin-top: 4px; font-size: 10px; color: #7c2d12;"></div>
+                            </div>
+                        </div>
+
+                        <p><b>② Verbo Clave:</b> Lanza 2 dados para elegir verbo.</p>
+                        <p><b>③ Construye:</b> Crea la oración correctamente.</p>
+                    </div>
+
+                    <div class="side-box" style="border-left: 5px solid #eab308;">
+                        <h3>⭐ REGLA DE PARES</h3>
+                        <p>Si obtienes pares (1-1, 2-2...), debes completar 2 casillas. (+10 pts por oración / +10 con aux).</p>
+                    </div>
+
+                    <div class="side-box" style="border-left: 5px solid #ef4444;">
+                        <h3>🎯 REGLA DEL 7</h3>
+                        <p>Si la suma es <b>7</b>, se activa el motor <b>TO BE (+15 pts)</b>.</p>
+                    </div>
+
+                    <div class="side-box">
+                        <h3>📋 12 VERBOS CLAVE</h3>
+                        <table class="verbs-table">
+                            <thead><tr><th>#</th><th>V1</th><th>V2</th><th>V3</th></tr></thead>
+                            <tbody>
+                                <tr><td>1</td><td>be</td><td>was/were</td><td>been</td></tr>
+                                <tr><td>2</td><td>have</td><td>had</td><td>had</td></tr>
+                                <tr><td>3</td><td>do</td><td>did</td><td>done</td></tr>
+                                <tr><td>4</td><td>go</td><td>went</td><td>gone</td></tr>
+                                <tr><td>5</td><td>work</td><td>worked</td><td>worked</td></tr>
+                                <tr><td>6</td><td>eat</td><td>ate</td><td>eaten</td></tr>
+                                <tr><td>7</td><td>see</td><td>saw</td><td>seen</td></tr>
+                                <tr><td>8</td><td>take</td><td>took</td><td>taken</td></tr>
+                                <tr><td>9</td><td>make</td><td>made</td><td>made</td></tr>
+                                <tr><td>10</td><td>write</td><td>wrote</td><td>written</td></tr>
+                                <tr><td>11</td><td>buy</td><td>bought</td><td>bought</td></tr>
+                                <tr><td>12</td><td>know</td><td>knew</td><td>known</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- TAB 2: MEET THE CHARACTERS -->
+        <div id="characters-tab" class="tab-content">
+            <div class="characters-grid">
+                <div class="character-card">
+                    <div class="avatar-placeholder">[ AVATAR: The Builder ]</div>
+                    <h3>The Builder</h3>
+                    <p style="font-size: 12px; color: var(--text-muted);">Representa el sujeto y la fundación de la oración.</p>
+                </div>
+                <div class="character-card">
+                    <div class="avatar-placeholder">[ AVATAR: Helper ]</div>
+                    <h3>Helper</h3>
+                    <p style="font-size: 12px; color: var(--text-muted);">Apoya la estructura con los verbos auxiliares.</p>
+                </div>
+                <div class="character-card">
+                    <div class="avatar-placeholder">[ AVATAR: Pirry's Explorer ]</div>
+                    <h3>Pirry's Explorer</h3>
+                    <p style="font-size: 12px; color: var(--text-muted);">Guía las preguntas y estimula el descubrimiento.</p>
+                </div>
+                <div class="character-card">
+                    <div class="avatar-placeholder">[ AVATAR: Time Mirror ]</div>
+                    <h3>Time Mirror</h3>
+                    <p style="font-size: 12px; color: var(--text-muted);">Refleja la línea de tiempo y los tiempos verbales.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <p>© 2026 The English Builder Machine™ — Sistema Visual Unificado del Idioma Inglés</p>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT FUNCTIONS -->
+    <script src="js/index.js"></script>
+</body>
+</html>

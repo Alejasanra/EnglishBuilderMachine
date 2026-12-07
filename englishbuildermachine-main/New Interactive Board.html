@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The English Builder Machine™ — Fully Alive Engine with Formulas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/New_Interactive_Board.css">
+    
+</head>
+<body>
+
+<div class="top-announcement">
+    <i class="fa-solid fa-trophy" aria-hidden="true"></i> TURN GRAMMAR INTO A GAME • TURN LEARNING INTO AN ADVENTURE!
+</div>
+
+<header class="site-header">
+    <div class="board-brand-container header-wrap">
+        <a href="homepage02.html#home" class="logo-area" aria-label="The English Builder Machine home">
+            <div class="logo-placeholder-box" aria-hidden="true">
+                <i class="fa-solid fa-cubes"></i>
+            </div>
+            <div>
+                <div class="logo-title">THE ENGLISH</div>
+                <div class="logo-subtitle">BUILDER MACHINE™</div>
+            </div>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="homepage02.html#home">Home</a></li>
+                <li><a href="homepage02.html#method">The Method</a></li>
+                <li><a href="homepage02.html#boardgame">Board Game</a></li>
+                <li><a href="homepage02.html#resources">Resources</a></li>
+                <li><a href="homepage02.html#community">Community</a></li>
+                <li><a href="homepage02.html#story">Story</a></li>
+                <li><a href="homepage02.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a class="icon-btn" href="homepage02.html#resources" title="Resources" aria-label="Resources">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </a>
+            <a class="icon-btn" href="homepage02.html#boardgame" title="Board game" aria-label="Board game">
+                <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<div class="console-container">
+    <div class="console-header">
+        <span>THE ENGLISH BUILDER MACHINE™ — FULLY ALIVE ENGINE WITH FORMULAS</span>
+        <button class="action-btn" onclick="randomizeEverything()">🎲 Nuevo Jugador / Pregunta</button>
+    </div>
+
+    <!-- 1. LEVEL -->
+    <div class="section-row">
+        <div class="label-tag">1. LEVEL</div>
+        <div class="level-tabs" id="levelContainer"></div>
+    </div>
+
+    <!-- 2. TOPIC -->
+    <div class="section-row">
+        <div class="label-tag">2. TOPIC</div>
+        <div class="topic-pills" id="topicContainer"></div>
+    </div>
+
+    <!-- 3. MAIN VERB & V1/V2/V3 DISPLAY -->
+    <div class="section-row">
+        <div class="label-tag">3. MAIN VERB</div>
+        <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap; width: calc(100% - 155px);">
+            <select class="select-input" id="verbSelect" onchange="updateEngine()"></select>
+            <button class="action-btn" style="background: var(--primary-blue);" onclick="randomizeVerb()">🎲 Random Verbo</button>
+            
+            <div class="verb-forms-display">
+                <div class="form-box"><span>V1 (BASE)</span><strong id="lblV1">-</strong></div>
+                <div class="form-box"><span>V2 (PAST)</span><strong id="lblV2">-</strong></div>
+                <div class="form-box"><span>V3 (PARTIC)</span><strong id="lblV3">-</strong></div>
+                <div class="form-box"><span>V-ING</span><strong id="lblIng">-</strong></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. MODE (PILLAR) -->
+    <div class="section-row">
+        <div class="label-tag">4. MODE (PILLAR)</div>
+        <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; width: calc(100% - 155px);">
+            <select class="select-input" id="tenseSelect" onchange="updateEngine()" style="max-width: 320px;">
+                <optgroup label="Tiempos Maestros (1-12)">
+                    <option value="simple-present">01 — Simple Present (Do / Does + V1)</option>
+                    <option value="simple-past">02 — Simple Past (Did + V2)</option>
+                    <option value="simple-future">03 — Simple Future (Will + V1)</option>
+                    <option value="present-continuous">04 — Present Continuous (Am/Is/Are + V-ing)</option>
+                    <option value="past-continuous">05 — Past Continuous (Was/Were + V-ing)</option>
+                    <option value="future-continuous">06 — Future Continuous (Will be + V-ing)</option>
+                    <option value="present-perfect">07 — Present Perfect (Have/Has + V3)</option>
+                    <option value="past-perfect">08 — Present Perfect (Had + V3)</option>
+                    <option value="future-perfect">09 — Future Perfect (Will have + V3)</option>
+                    <option value="present-perfect-cont">10 — Present Perfect Cont. (Have/Has been + V-ing)</option>
+                    <option value="past-perfect-cont">11 — Present Perfect Cont. (Had been + V-ing)</option>
+                    <option value="future-perfect-cont">12 — Present Perfect Cont. (Will have been + V-ing)</option>
+                </optgroup>
+                <optgroup label="Verbos Modales (13-16)">
+                    <option value="modal-would">13. Would (Condicional / -ría)</option>
+                    <option value="modal-could">14. Could (Posibilidad / Poder)</option>
+                    <option value="modal-should">15. Should (Sugerencia / Consejo)</option>
+                    <option value="modal-must">16. Must / Have to (Obligación)</option>
+                </optgroup>
+                <optgroup label="Estados de TO BE (17-20)">
+                    <option value="state-tobe-identity">17. TO BE: Estado / Identidad</option>
+                    <option value="state-tobe-continuous">18. TO BE: Aux. Continuo (BE + V-ing)</option>
+                    <option value="state-tobe-participle">19. TO BE: Estado Participio (Been)</option>
+                    <option value="state-tobe-passive">20. TO BE: Voz Pasiva / Futuro</option>
+                </optgroup>
+            </select>
+            <button class="action-btn" style="background: var(--primary-blue);" onclick="randomizeTense()">🎲 Random Modo</button>
+            <div class="use-card" id="useCard"></div>
+        </div>
+    </div>
+
+    <!-- 5. ZOOM / PROMPT CON FÓRMULAS MAESTRAS -->
+    <div class="section-row">
+        <div class="label-tag">5. ZOOM / PROMPT</div>
+        <div class="zoom-box" id="zoomBox">
+            <div class="zoom-header">
+                <span style="font-size: 11px; font-weight: bold; color: #166534;">AYUDA DEL PILAR & PREGUNTA GANCHO</span>
+            </div>
+            <div class="question-box" id="questionBox">"Cargando pregunta..."</div>
+
+            <div style="font-size: 11px; font-weight: 800; color: #1e293b; margin-top: 10px;">📐 FÓRMULAS ESTRUCTURALES (+, -, ?):</div>
+            <div class="formula-panel" id="formulaPanel"></div>
+        </div>
+    </div>
+
+    <!-- 6. BUILDER BLOCKS -->
+    <div class="section-row">
+        <div class="label-tag">6. BUILDER BLOCKS</div>
+        <div class="blocks-assembly" id="blocksContainer"></div>
+    </div>
+</div>
+
+<!-- MODAL SUBJECT -->
+<div class="modal-overlay" id="subjectModal">
+    <div class="modal-card" style="border: 3px solid var(--b-subject);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-subject);">👤 Subject Selector (Sujeto)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('subjectModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona el sujeto de la oración:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #0284c7;" onclick="selectSubject('I')">I (Yo)</div>
+            <div class="freq-item" style="background: #0369a1;" onclick="selectSubject('You')">You (Tú / Ustedes)</div>
+            <div class="freq-item" style="background: #0284c7;" onclick="selectSubject('He')">He (Él)</div>
+            <div class="freq-item" style="background: #0369a1;" onclick="selectSubject('She')">She (Ella)</div>
+            <div class="freq-item" style="background: #0284c7;" onclick="selectSubject('We')">We (Nosotros)</div>
+            <div class="freq-item" style="background: #0369a1;" onclick="selectSubject('They')">They (Ellos / Ellas)</div>
+            <div class="freq-item" style="background: #475569;" onclick="selectSubject('my family')">My Family (Mi familia)</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL AUXILIARY -->
+<div class="modal-overlay" id="auxModal">
+    <div class="modal-card" style="border: 3px solid var(--b-aux);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-aux);">⚙️ Auxiliary & Wheel Engine</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('auxModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona el auxiliar o estructura de la rueda:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('do / does')">Do / Does (Simple Present)</div>
+            <div class="freq-item" style="background: #b45309;" onclick="selectAux('did')">Did (Simple Past)</div>
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('will')">Will (Simple Future)</div>
+            <div class="freq-item" style="background: #b45309;" onclick="selectAux('have / has')">Have / Has (Present Perfect)</div>
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('had')">Had (Past Perfect)</div>
+            <div class="freq-item" style="background: #b45309;" onclick="selectAux('would')">Would (Condicional -ría)</div>
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('could')">Could (Podría)</div>
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('should')">Should (Debería)</div>
+            <div class="freq-item" style="background: #d97706;" onclick="selectAux('must')">Must (Obligación)</div>
+            <div class="freq-item" style="background: #78350f;" onclick="selectAux('want to')">Want to (Rueda: Querer)</div>
+            <div class="freq-item" style="background: #78350f;" onclick="selectAux('have to')">Have to (Rueda: Tener que)</div>
+            <div class="freq-item" style="background: #78350f;" onclick="selectAux('need to')">Need to (Rueda: Necesitar)</div>
+            <div class="freq-item" style="background: #78350f;" onclick="selectAux('used to')">Used to (Rueda: Solía)</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL FREQUENCY -->
+<div class="modal-overlay" id="frequencyModal">
+    <div class="modal-card" style="border: 3px solid var(--b-frq);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-frq);">🔄 Frequency Scale (Adverbios)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('frequencyModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona la frecuencia de ocurrencia:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #16a34a;" onclick="selectFrequency('always')">Always (Siempre - 100%)[cite: 4]</div>
+            <div class="freq-item" style="background: #22c55e;" onclick="selectFrequency('usually')">Usually (Usualmente)[cite: 4]</div>
+            <div class="freq-item" style="background: #4ade80;" onclick="selectFrequency('normally')">Normally (Normalmente)[cite: 4]</div>
+            <div class="freq-item" style="background: #facc15; color:#0f172a;" onclick="selectFrequency('often')">Often (A menudo)[cite: 4]</div>
+            <div class="freq-item" style="background: #eab308;" onclick="selectFrequency('sometimes')">Sometimes (A veces - 50%)[cite: 4]</div>
+            <div class="freq-item" style="background: #f97316;" onclick="selectFrequency('occasionally')">Occasionally (Ocasionalmente)[cite: 4]</div>
+            <div class="freq-item" style="background: #ec4899;" onclick="selectFrequency('seldom')">Seldom (Rara vez)[cite: 4]</div>
+            <div class="freq-item" style="background: #f43f5e;" onclick="selectFrequency('rarely')">Rarely (Poco común)[cite: 4]</div>
+            <div class="freq-item" style="background: #dc2626;" onclick="selectFrequency('never')">Never (Nunca - 0%)[cite: 4]</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL VERB -->
+<div class="modal-overlay" id="verbModal">
+    <div class="modal-card" style="border: 3px solid var(--b-verb);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-verb);">⚡ Verb Engine (-ING & Base)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('verbModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona la forma del verbo:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #ef4444;" onclick="selectVerbForm('study')">V1 Base (ej. study)</div>
+            <div class="freq-item" style="background: #dc2626;" onclick="selectVerbForm('studying')">V-ING Gerundio</div>
+            <div class="freq-item" style="background: #b91c1c;" onclick="selectVerbForm('studied')">V2 / V3 Participio</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL OSASCOM + OI -->
+<div class="modal-overlay" id="osascomModal">
+    <div class="modal-card" style="border: 3px solid var(--b-object);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-object);">📦 Object Builder (OD + OI)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('osascomModal')">✕</button>
+        </div>
+        <p style="font-size: 11px; font-weight: 800; color: #166534; margin-bottom: 6px; text-transform: uppercase;">1. Objeto Directo (OD) — OSASCOM</p>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px;">
+            <div><label style="font-size:10px; font-weight:bold;">Opinion</label><select id="o_opinion" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguna --</option><option value="a beautiful">a beautiful</option><option value="a nice">a nice</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Size</label><select id="o_size" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguno --</option><option value="big">big</option><option value="small">small</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Age</label><select id="o_age" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguna --</option><option value="old">old</option><option value="new">new</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Shape</label><select id="o_shape" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguna --</option><option value="round">round</option><option value="square">square</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Color</label><select id="o_color" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguno --</option><option value="red">red</option><option value="blue">blue</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Origin</label><select id="o_origin" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguno --</option><option value="Italian">Italian</option><option value="American">American</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Material</label><select id="o_material" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()"><option value="">-- Ninguno --</option><option value="wooden">wooden</option><option value="metallic">metallic</option></select></div>
+            <div><label style="font-size:10px; font-weight:bold;">Noun (Sustantivo)</label><input type="text" id="o_noun" class="select-input" style="width:100%; padding:4px;" value="table" oninput="buildObjectPhrase()"></div>
+        </div>
+        <p style="font-size: 11px; font-weight: 800; color: #166534; margin-bottom: 6px; text-transform: uppercase;">2. Objeto Indirecto (OI) — Destinatario Opcional</p>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px;">
+            <div>
+                <label style="font-size:10px; font-weight:bold;">Preposición</label>
+                <select id="oi_prep" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()">
+                    <option value="">-- Sin Objeto Indirecto --</option>
+                    <option value="to">to (a...)</option>
+                    <option value="for">for (para...)</option>
+                </select>
+            </div>
+            <div>
+                <label style="font-size:10px; font-weight:bold;">Destinatario</label>
+                <select id="oi_target" class="select-input" style="width:100%; padding:4px;" onchange="buildObjectPhrase()">
+                    <option value="my family">my family</option>
+                    <option value="my daughter">my daughter</option>
+                    <option value="the manager">the manager</option>
+                    <option value="me">me</option>
+                </select>
+            </div>
+        </div>
+        <div style="background:#f0fdf4; border:2px dashed var(--b-object); padding:10px; border-radius:8px; font-weight:bold; color:#14532d; text-align:center; margin-bottom:15px; font-size:13px;" id="osascomResult">a beautiful big new round blue Italian metallic table</div>
+        <button class="action-btn" style="background: var(--b-object); width: 100%; padding: 10px;" onclick="applyObject()">✓ Insertar Objeto (OD + OI)</button>
+    </div>
+</div>
+
+<!-- MODAL MANNY BIKE (COMPLETO A, B, C, D) -->
+<div class="modal-overlay" id="mannerModal">
+    <div class="modal-card" style="border: 3px solid var(--b-manner);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-manner);">🚴 Manny Bike (Manner / How?)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('mannerModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Elige cómo se ejecuta la acción (Modo/Método):</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background:#f97316;" onclick="selectManner('quickly')">A. STYLE (Adverbio en -ly): carefully, quickly</div>
+            <div class="freq-item" style="background:#ea580c;" onclick="selectManner('using JavaScript')">B. TOOL (Herramienta): using a tool</div>
+            <div class="freq-item" style="background:#c2410c;" onclick="selectManner('by practicing every day')">C. PRACTICE (Acción): by practicing</div>
+            <div class="freq-item" style="background:#9a3412;" onclick="selectManner('through experience')">D. PATH (Camino/Ruta): through experience</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL PIRRYS -->
+<div class="modal-overlay" id="placeModal">
+    <div class="modal-card" style="border: 3px solid var(--b-place);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-place);">🧭 Pirrys Place Assistant (In / On / At)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('placeModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona el nivel de precisión espacial:</p>
+        <div class="freq-grid">
+            <div class="freq-item p-in" style="background:#0284c7;" onclick="selectPlace('in the city')">IN (Áreas Grandes / Contenedores): in Canada</div>
+            <div class="freq-item p-on" style="background:#d97706;" onclick="selectPlace('on the street')">ON (Superficies / Tránsito): on a bus</div>
+            <div class="freq-item p-at" style="background:#b91c1c;" onclick="selectPlace('at home')">AT (Punto Específico / GPS): at home</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL TIMMY TIME -->
+<div class="modal-overlay" id="timeModal">
+    <div class="modal-card" style="border: 3px solid var(--b-time);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-time);">⏳ Timmy Time Assistant (In / On / At)</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('timeModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona la escala temporal:</p>
+        <div class="freq-grid">
+            <div class="freq-item p-in" style="background:#0284c7;" onclick="selectTime('in 2026')">IN (Períodos Largos): in 2026</div>
+            <div class="freq-item p-on" style="background:#d97706;" onclick="selectTime('on Monday')">ON (Días y Fechas): on Monday</div>
+            <div class="freq-item p-at" style="background:#b91c1c;" onclick="selectTime('at 3 PM')">AT (Momento Exacto): at 3 PM</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL REASON (COMPLETO A, B, C, D) -->
+<div class="modal-overlay" id="reasonModal">
+    <div class="modal-card" style="border: 3px solid var(--b-reason);">
+        <div class="modal-header">
+            <h3 style="color: #0284c7;">💡 Reason Master (Why?)[cite: 4]</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('reasonModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Elige el conector de motivo o propósito[cite: 4]:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #0284c7;" onclick="selectReason('to study english')">A. Purpose: to + verb[cite: 4]</div>
+            <div class="freq-item" style="background: #0369a1;" onclick="selectReason('because it is important')">B. Explanation: because + clause[cite: 4]</div>
+            <div class="freq-item" style="background: #0284c7;" onclick="selectReason('in order to improve')">C. Formal Purpose: in order to[cite: 4]</div>
+            <div class="freq-item" style="background: #0369a1;" onclick="selectReason('so that I can travel')">D. Goal: so that + clause[cite: 4]</div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL BRIDGE (COMPLETO A, B, C, D) -->
+<div class="modal-overlay" id="bridgeModal">
+    <div class="modal-card" style="border: 3px solid var(--b-bridge);">
+        <div class="modal-header">
+            <h3 style="color: var(--b-bridge);">🌉 Bridge Connector</h3>
+            <button class="action-btn" style="background:#ef4444;" onclick="closeModal('bridgeModal')">✕</button>
+        </div>
+        <p style="font-size: 12px; color: #475569; margin-bottom: 12px;">Selecciona el conector para encadenar la siguiente oración[cite: 5]:</p>
+        <div class="freq-grid">
+            <div class="freq-item" style="background: #0891b2;" onclick="selectBridge('and then...')">A. Addition: and / and then[cite: 5]</div>
+            <div class="freq-item" style="background: #0e7490;" onclick="selectBridge('but...')">B. Contrast: but / however[cite: 5]</div>
+            <div class="freq-item" style="background: #0891b2;" onclick="selectBridge('because...')">C. Cause: because / since[cite: 5]</div>
+            <div class="freq-item" style="background: #0e7490;" onclick="selectBridge('if...')">D. Condition: if / in case[cite: 5]</div>
+        </div>
+    </div>
+</div>
+
+<footer id="contact" class="site-footer">
+    <div class="board-brand-container">
+        <div class="footer-wrap">
+            <a class="footer-brand" href="homepage02.html#home">
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i> The English Builder Machine™
+            </a>
+
+            <div class="footer-socials" aria-label="Social media">
+                <a href="homepage02.html#contact" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                <a href="homepage02.html#contact" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="homepage02.html#contact" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-tagline">
+            Build English. Understand English. Think in English.<br>
+            © 2026 The English Builder Machine™. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+  <!-- FUNCIONES JAVASCRIPT -->
+    <script src="js/New_Interactive_Board.js"></script>
+</body>
+</html>
